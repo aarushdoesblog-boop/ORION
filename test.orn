@@ -1,0 +1,4 @@
+init x >> {int(10)}
+
+if x > {int(5)}:
+    alert "High"
